@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whisker &amp; Comb – Cat-only Grooming Salon, Upper Thomson</title>
+<meta name="description" content="A grooming salon for cats only. Baths, de-shedding, nail trims and lion cuts, one cat at a time, no dogs on the premises. See prices, opening hours and book a slot online. (Portfolio demo by Northline Digital.)">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Whisker & Comb – Cat-only grooming">
+<meta property="og:description" content="One cat at a time, no dogs. Portfolio demo by Northline Digital.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1547565527-389ccd19e85b?auto=format&fit=crop&w=1200&h=630&q=70">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --oat:#f4ede3;--oat-2:#ebe2d4;--cream:#fbf8f3;--cocoa:#2b211c;--cocoa-2:#55473e;--mute:#7a6c61;--line:#dccfbe;
+ --sage:#4d5b43;--sage-2:#3e4a36;--clay:#b0583a;--err:#a8402a;
+ --serif:"Young Serif",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;
+ --max:1240px;--gut:clamp(20px,4vw,52px);--r:18px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--cocoa);background:var(--oat)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.01em}
+.eyebrow{font-size:14px;font-weight:600;color:var(--clay);margin-bottom:14px}
+
+/* top note + header */
+.note{background:var(--cocoa);color:#d9cdbf;font-size:13px;text-align:center;padding:8px var(--gut)}
+.note a{color:#fff}
+header.hd{position:absolute;left:0;right:0;z-index:30;color:var(--cocoa)}
+header.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:none;padding:0 var(--gut)}
+.logo{font-family:var(--serif);font-size:24px;text-decoration:none;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.logo span{color:#f0c7a8}
+.hnav{display:flex;align-items:center;gap:30px}
+.hnav ul{display:flex;gap:28px;list-style:none}
+.hnav ul a{text-decoration:none;font-weight:500;font-size:15.5px}
+.hnav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15.5px/1 var(--sans);padding:15px 24px;min-height:48px;border-radius:999px;background:var(--sage);color:#fff;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s;white-space:nowrap}
+.btn:hover{background:var(--sage-2)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn.light{background:var(--cream);color:var(--cocoa)}
+.btn.light:hover{background:#fff}
+.menu-btn{display:none;background:var(--cream);border:0;border-radius:999px;padding:10px 16px;font:600 15px var(--sans);color:var(--cocoa);cursor:pointer;min-height:44px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:5fr 7fr;min-height:min(92vh,860px);background:var(--oat)}
+.hero-photo{position:relative;overflow:hidden;background:var(--cocoa-2)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 55%}
+.hero-photo::after{content:"";position:absolute;inset:0 0 auto 0;height:140px;background:linear-gradient(rgba(30,22,18,.45),transparent)}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:150px var(--gut) 72px clamp(32px,6vw,96px)}
+.hero-text .hnav-spacer{height:0}
+.hero h1{font-size:clamp(40px,5vw,72px);line-height:1.04;letter-spacing:-.015em;max-width:11em;margin-bottom:26px}
+.hero p.lead{font-size:19px;color:var(--cocoa-2);max-width:30em;margin-bottom:34px}
+.hero .ctas{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.link{font-weight:600;text-underline-offset:5px;text-decoration-thickness:1.5px}
+.link:hover{color:var(--clay)}
+.hero-note{margin-top:56px;display:flex;gap:28px;flex-wrap:wrap;font-size:15px;color:var(--cocoa-2)}
+.hero-note b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--cocoa)}
+
+/* status bar */
+.bar{background:var(--sage);color:#eef0e8}
+.bar .wrap{display:flex;align-items:center;gap:36px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap;font-size:15.5px}
+.bar .now{display:flex;align-items:center;gap:10px;font-weight:600;color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:#c9e3b3;box-shadow:0 0 0 4px rgba(201,227,179,.2)}
+.dot.closed{background:#e9b6a6;box-shadow:0 0 0 4px rgba(233,182,166,.2)}
+.bar a{color:#fff}
+.bar .push{margin-left:auto}
+
+/* why */
+.why{padding:120px 0}
+.why .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.why .txt{grid-column:1/6;padding-top:40px}
+.why .txt p{color:var(--cocoa-2);margin-top:20px;max-width:30em}
+.why .txt ul{list-style:none;margin-top:32px;border-top:1px solid var(--line)}
+.why .txt li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:10em 1fr;gap:16px;font-size:15.5px}
+.why .txt li b{font-weight:600}
+.why .txt li span{color:var(--cocoa-2)}
+.why .pics{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.why figure{margin:0}
+.why img{width:100%;object-fit:cover;border-radius:var(--r)}
+.why .p1 img{aspect-ratio:4/5}
+.why .p2{margin-top:120px}
+.why .p2 img{aspect-ratio:3/4}
+.why figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+
+/* band */
+.band{position:relative;height:min(70vh,620px);overflow:hidden;background:var(--cocoa)}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.band blockquote{position:absolute;left:var(--gut);bottom:44px;max-width:20em;color:#fff;font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);line-height:1.2;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+
+/* prices */
+.prices{padding:120px 0;background:var(--cream)}
+.prices-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:56px}
+.prices-head > div{grid-column:1/7}
+.prices-head p{grid-column:8/13;align-self:end;color:var(--cocoa-2)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 80px}
+.menu h3{font-size:24px;padding-bottom:14px;border-bottom:1.5px solid var(--cocoa);margin-bottom:6px}
+.item{padding:18px 0;border-bottom:1px solid var(--line)}
+.item .top{display:flex;align-items:baseline;gap:12px}
+.item .top b{font-weight:600;font-size:18px}
+.item .top i{flex:1;border-bottom:1.5px dotted var(--line);transform:translateY(-5px)}
+.item .top span{font-family:var(--serif);font-size:20px;white-space:nowrap}
+.item p{color:var(--cocoa-2);font-size:15.5px;margin-top:4px;max-width:32em}
+.item small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.menu-note{margin-top:28px;font-size:14.5px;color:var(--mute);grid-column:1/-1}
+.choose{margin-top:12px;font:600 14.5px var(--sans);color:var(--sage);background:none;border:0;cursor:pointer;padding:6px 0;text-decoration:underline;text-underline-offset:4px;min-height:36px}
+.choose:hover{color:var(--clay)}
+
+/* visit */
+.visit{padding:120px 0}
+.visit .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.visit figure{grid-column:1/6;margin:0;position:sticky;top:40px}
+.visit figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:72% 50%;border-radius:var(--r)}
+.visit .steps{grid-column:7/13}
+.visit ol{list-style:none;margin-top:36px}
+.visit li{display:grid;grid-template-columns:84px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.visit li time{font-family:var(--serif);font-size:20px;color:var(--clay)}
+.visit li h3{font-family:var(--sans);font-weight:600;font-size:18px;margin-bottom:4px}
+.visit li p{color:var(--cocoa-2);font-size:15.5px}
+
+/* book */
+.book{padding:120px 0;background:var(--oat-2)}
+.book .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.book .side{grid-column:1/5}
+.book .side > p{color:var(--cocoa-2);margin:18px 0 36px}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours caption{text-align:left;font-weight:600;margin-bottom:8px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:600;color:var(--sage)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500;font-size:13px}
+.addr{margin-top:28px;font-size:15.5px;color:var(--cocoa-2)}
+.addr b{display:block;color:var(--cocoa);font-weight:600}
+form.b{grid-column:6/13;background:var(--cream);border-radius:24px;padding:40px}
+form.b h3{font-size:26px;margin-bottom:26px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.fld{display:block;margin-bottom:20px}
+.fld > span:first-child,.lbl{display:block;font-size:14.5px;font-weight:600;margin-bottom:8px}
+.fld em{font-style:normal;color:var(--mute);font-weight:400}
+.fld input,.fld select,.fld textarea{width:100%;font:400 16px var(--sans);color:var(--cocoa);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(77,91,67,.15)}
+.fld [aria-invalid=true]{border-color:var(--err)}
+.err{display:none;font-size:13.5px;color:var(--err);margin-top:6px}
+.err.on{display:block}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.slot{position:relative}
+.slot input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.slot span{display:block;padding:11px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:500;font-size:15px;min-width:76px;text-align:center}
+.slot input:checked+span{background:var(--cocoa);border-color:var(--cocoa);color:#fff}
+.slot input:focus-visible+span{outline:2px solid var(--sage);outline-offset:2px}
+.slot input:disabled+span{color:var(--mute);text-decoration:line-through;background:transparent;cursor:not-allowed}
+.slot-note{font-size:13.5px;color:var(--mute);margin-bottom:20px}
+.status{display:none;margin-top:20px;padding:16px 18px;border-radius:12px;font-size:15.5px}
+.status.on{display:block}
+.status b{display:block;font-weight:600}
+.status.ok{background:#e6ecdf}
+.status.demo{background:var(--oat)}
+.status.bad{background:#f6e0d8}
+
+/* faq */
+.faq{padding:110px 0}
+.faq .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.faq .h{grid-column:1/5}
+.faq .list{grid-column:6/13}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:19px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--serif);font-size:24px;line-height:1;color:var(--clay);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 22px 0;color:var(--cocoa-2)}
+
+footer{background:var(--cocoa);color:#cbbfb2;padding:64px 0 40px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:32px 24px}
+footer .fl{grid-column:1/6}
+footer .fl b{font-family:var(--serif);font-weight:400;font-size:30px;color:#fff;display:block;margin-bottom:10px}
+footer .fc{grid-column:span 2}
+footer h3{font-family:var(--sans);font-weight:600;font-size:14px;color:#fff;margin-bottom:10px}
+footer ul{list-style:none;display:grid;gap:6px}
+footer a{color:#e8ddd0;text-decoration:none}footer a:hover{text-decoration:underline}
+footer .legal{grid-column:1/-1;border-top:1px solid #45372f;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.5px;color:#a89a8d}
+
+.mbook{display:none}
+
+@media (prefers-reduced-motion:no-preference){
+ .rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+ .rv.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+@media (max-width:1060px){
+ .hnav ul{gap:20px}
+ .hero{grid-template-columns:1fr 1fr}
+ .why .txt,.why .pics{grid-column:1/-1}
+ .why .txt{padding-top:0;max-width:640px}
+ .why .pics{margin-top:24px}
+ .prices-head > div,.prices-head p{grid-column:1/-1}
+ .menu{gap:0 40px}
+ .visit figure{grid-column:1/6}.visit .steps{grid-column:6/13}
+ .book .side,form.b{grid-column:1/-1}
+ .book .side{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+ .book .side > *:not(.hours):not(.addr){grid-column:1/-1}
+ .faq .h,.faq .list{grid-column:1/-1}
+ footer .fl{grid-column:1/-1}footer .fc{grid-column:span 4}
+}
+@media (max-width:860px){
+ .hnav ul,.hnav > .btn{display:none}
+ .menu-btn{display:block}
+ .hnav ul.open{display:flex;position:fixed;inset:var(--navtop,84px) 0 0 0;background:var(--oat);flex-direction:column;gap:0;padding:8px var(--gut);z-index:29}
+ .hnav ul.open li{border-bottom:1px solid var(--line)}
+ .hnav ul.open a{display:block;font-family:var(--serif);font-size:28px;padding:16px 0;color:var(--cocoa)}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-photo{height:62vh;min-height:380px;max-height:560px}
+ .hero-text{padding:40px var(--gut) 56px}
+ .hero h1{font-size:clamp(36px,9.5vw,52px)}
+ .hero p.lead{font-size:17.5px}
+ .hero-note{margin-top:36px}
+ .bar .wrap{gap:8px 24px;font-size:15px}
+ .bar .push{display:none}
+ .why,.prices,.visit,.book,.faq{padding:80px 0}
+ .why .txt li{grid-template-columns:1fr;gap:2px}
+ .why .pics{gap:12px}
+ .why .p2{margin-top:56px}
+ .band{height:auto}
+ .band img{aspect-ratio:4/3;height:auto}
+ .band blockquote{position:static;background:var(--cocoa);text-shadow:none;max-width:none;padding:28px var(--gut) 32px;font-size:24px}
+ .menu{grid-template-columns:1fr}
+ .menu > div + div{margin-top:48px}
+ .visit figure{position:static;grid-column:1/-1}
+ .visit figure img{aspect-ratio:4/3}
+ .visit .steps{grid-column:1/-1}
+ .visit li{grid-template-columns:64px 1fr;gap:14px}
+ .book .side{display:block}
+ form.b{padding:26px 18px;border-radius:18px}
+ .grid2{grid-template-columns:1fr}
+ form.b .btn{width:100%}
+ footer .fc{grid-column:span 6}
+ .mbook{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:25;transform:translateY(140%);transition:transform .3s;visibility:hidden}
+ .mbook.show{transform:none;visibility:visible}
+ .mbook .btn{flex:1;box-shadow:0 10px 30px rgba(43,33,28,.3)}
+ footer{padding-bottom:100px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="note" role="note">Portfolio demo by <a href="mailto:hellonorthlinedigital.com@gmail.com">Northline Digital</a>. Whisker &amp; Comb is a fictional business; photos are stock.</div>
+
+<header class="hd" id="hd">
+ <div class="wrap">
+  <a class="logo" href="#main">Whisker <span>&amp;</span> Comb</a>
+  <nav class="hnav" aria-label="Main">
+   <ul id="nav">
+    <li><a href="#prices">Prices</a></li>
+    <li><a href="#visit">Your cat's visit</a></li>
+    <li><a href="#book">Hours &amp; booking</a></li>
+    <li><a href="#faq">FAQ</a></li>
+   </ul>
+   <a class="btn" href="#book">Book a groom</a>
+   <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+ <section class="hero" aria-labelledby="h1">
+  <div class="hero-photo">
+   <img src="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&fit=crop&w=1100&q=75" srcset="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&fit=crop&w=1100&q=75 1100w" sizes="(max-width:860px) 100vw, 42vw" width="1100" height="1650" alt="A long-haired tabby and white cat sitting calmly in afternoon light by a window" fetchpriority="high">
+  </div>
+  <div class="hero-text">
+   <p class="eyebrow">Upper Thomson · cats only</p>
+   <h1 id="h1">A quiet grooming salon for cats, and only cats.</h1>
+   <p class="lead">Baths, de-shedding, nail trims and lion cuts, done one cat at a time in a room that has never had a dog in it. Most grooms take 60 to 90 minutes.</p>
+   <div class="ctas">
+    <a class="btn" href="#book">Book a groom</a>
+    <a class="link" href="#prices">See prices</a>
+   </div>
+   <div class="hero-note">
+    <div><b>From S$45</b>Express tidy</div>
+    <div><b>No sedation</b>We stop if your cat is stressed</div>
+   </div>
+  </div>
+ </section>
+
+ <div class="bar" aria-label="Opening status">
+  <div class="wrap">
+   <span class="now"><i class="dot" id="dot" aria-hidden="true"></i><span id="status">Open today 10am – 7pm</span></span>
+   <span>Upper Thomson (fictional location)</span>
+   <span class="push"><a href="#book">Check times and book</a></span>
+  </div>
+ </div>
+
+ <section class="why" aria-labelledby="why-h">
+  <div class="wrap">
+   <div class="txt">
+    <p class="eyebrow">Why cats only</p>
+    <h2 id="why-h">Most cats hate the groomer because of everything else in the room.</h2>
+    <p>Barking, other animals' smells and long waits in a cage are what make grooming stressful. So we took them away. One cat is groomed at a time, and the next booking doesn't start until the room is cleaned.</p>
+    <ul>
+     <li><b>No dogs, ever</b><span>The salon has only ever been used for cats.</span></li>
+     <li><b>One cat at a time</b><span>Your cat isn't waiting next to anyone else's.</span></li>
+     <li><b>Breaks when needed</b><span>If your cat needs a pause, we pause. If it's too much, we stop and call you.</span></li>
+    </ul>
+   </div>
+   <div class="pics">
+    <figure class="p1 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1673125301363-a77535ae96fe?auto=format&fit=crop&w=700&q=72" width="700" height="875" alt="A cream Persian cat being gently held on a grooming table"><figcaption>Flat-faced breeds get extra care around the eyes and nose.</figcaption></figure>
+    <figure class="p2 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1780732659746-8c2276f3ddc6?auto=format&fit=crop&w=700&q=72" width="700" height="933" alt="A tortoiseshell cat lying relaxed while being brushed with a de-shedding comb"><figcaption>De-shedding before the bath, not after.</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <div class="band">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1547565527-389ccd19e85b?auto=format&fit=crop&w=2000&q=70" srcset="https://images.unsplash.com/photo-1547565527-389ccd19e85b?auto=format&fit=crop&w=900&q=70 900w, https://images.unsplash.com/photo-1547565527-389ccd19e85b?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" width="2000" height="1336" alt="A ginger Exotic Shorthair kitten wrapped in a towel after a bath">
+  <blockquote>Towel-dried first, then a low, warm dryer. Never a cage dryer.</blockquote>
+ </div>
+
+ <section class="prices" id="prices" aria-labelledby="prices-h">
+  <div class="wrap">
+   <div class="prices-head">
+    <div><p class="eyebrow">Prices</p><h2 id="prices-h">Grooms and add-ons</h2></div>
+    <p>Prices are for short-haired cats. Long-haired and matted coats take longer, so we confirm the final price when you drop off, before we start.</p>
+   </div>
+   <div class="menu">
+    <div>
+     <h3>Grooms</h3>
+     <div class="item"><div class="top"><b>Express tidy</b><i></i><span>S$45</span></div><p>Brush-out and de-shed, nail trim, ear clean, eye wipe.</p><small>About 45 minutes</small><button class="choose" type="button" data-svc="Express tidy">Book this</button></div>
+     <div class="item"><div class="top"><b>Full groom</b><i></i><span>S$85</span></div><p>Everything in the express tidy, plus a bath with a gentle cat shampoo, towel and low-heat dry, and a sanitary trim.</p><small>About 90 minutes · Long hair from S$105</small><button class="choose" type="button" data-svc="Full groom">Book this</button></div>
+     <div class="item"><div class="top"><b>Lion cut</b><i></i><span>S$120</span></div><p>Full groom with the body clipped short, leaving the mane, boots and tail tuft. Often the kindest option for badly matted coats.</p><small>About 2 hours</small><button class="choose" type="button" data-svc="Lion cut">Book this</button></div>
+    </div>
+    <div>
+     <h3>Add-ons</h3>
+     <div class="item"><div class="top"><b>Mat removal</b><i></i><span>from S$15</span></div><p>Per area, by comb or clipper depending on how close the mat is to the skin.</p></div>
+     <div class="item"><div class="top"><b>Nail caps fitted</b><i></i><span>S$20</span></div><p>Soft caps on the front paws. Last around four to six weeks.</p></div>
+     <div class="item"><div class="top"><b>Nail trim only</b><i></i><span>S$18</span></div><p>Walk-in when there's a free slot, or book a 15-minute visit.</p></div>
+     <div class="item"><div class="top"><b>Senior cat care</b><i></i><span>no charge</span></div><p>Cats over 12 get shorter sessions with more breaks. Tell us when you book.</p></div>
+    </div>
+    <p class="menu-note">Prices are sample figures for this fictional salon.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+   <figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1728013274420-ed02b1f58887?auto=format&fit=crop&w=900&q=72" width="900" height="1125" alt="A white long-haired cat being steadied by a groomer's hands at the grooming sink"></figure>
+   <div class="steps">
+    <p class="eyebrow">Your cat's visit</p>
+    <h2 id="visit-h">What happens between drop-off and pick-up</h2>
+    <ol>
+     <li><time>0:00</time><div><h3>Drop-off and check-over</h3><p>We look at the coat, skin and nails with you, agree what we're doing, and confirm the price.</p></div></li>
+     <li><time>0:10</time><div><h3>Brush-out</h3><p>Loose undercoat and small mats come out first, so the bath can reach the skin.</p></div></li>
+     <li><time>0:30</time><div><h3>Bath and dry</h3><p>Lukewarm water, cat shampoo, then towel and a low dryer held by hand.</p></div></li>
+     <li><time>1:00</time><div><h3>Finish</h3><p>Nails, ears, eyes and any trimming. Lion cuts are clipped at this stage.</p></div></li>
+     <li><time>1:20</time><div><h3>Photo and pick-up</h3><p>You get a message with a photo when your cat is ready, so they aren't left waiting.</p></div></li>
+    </ol>
+   </div>
+  </div>
+ </section>
+
+ <section class="book" id="book" aria-labelledby="book-h">
+  <div class="wrap">
+   <div class="side">
+    <p class="eyebrow">Hours &amp; booking</p>
+    <h2 id="book-h">Book a slot</h2>
+    <p>Pick a groom, a day and a time. We'll reply by email to confirm, usually the same day.</p>
+    <table class="hours" id="ht">
+     <caption>Opening hours</caption>
+     <tbody>
+      <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>10am – 7pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>10am – 7pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>10am – 7pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>10am – 8pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>9am – 6pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>9am – 5pm</td></tr>
+     </tbody>
+    </table>
+    <p class="addr"><b>Upper Thomson</b>Fictional salon, so no real address. Bring your cat in a closed carrier.</p>
+   </div>
+
+   <form class="b" id="bf" name="whisker-booking" method="POST" data-netlify="true" netlify-honeypot="bot" novalidate>
+    <input type="hidden" name="form-name" value="whisker-booking">
+    <p hidden><label>Leave empty <input name="bot" tabindex="-1"></label></p>
+    <h3>Booking request</h3>
+    <div class="grid2">
+     <label class="fld"><span>Groom</span>
+      <select name="service" id="svc"><option>Express tidy</option><option selected>Full groom</option><option>Lion cut</option><option>Nail trim only</option><option>Not sure, please advise</option></select></label>
+     <label class="fld"><span>Date</span>
+      <input type="date" name="date" id="date" required aria-describedby="date-e"><span class="err" id="date-e">Please choose a day we're open (we're closed on Mondays).</span></label>
+    </div>
+    <div class="fld" role="group" aria-labelledby="slot-l">
+     <span class="lbl" id="slot-l">Time</span>
+     <div class="slots" id="slots"></div>
+     <p class="slot-note" id="slot-n">Choose a date to see times.</p>
+    </div>
+    <div class="grid2">
+     <label class="fld"><span>Cat's name</span><input name="cat" id="fCat" required aria-describedby="fCat-e"><span class="err" id="fCat-e">Please tell us your cat's name.</span></label>
+     <label class="fld"><span>Coat</span><select name="coat"><option>Short hair</option><option>Long hair</option><option>Some matting</option><option>Heavily matted</option></select></label>
+    </div>
+    <div class="grid2">
+     <label class="fld"><span>Your name</span><input name="name" id="fName" autocomplete="name" required aria-describedby="fName-e"><span class="err" id="fName-e">Please enter your name.</span></label>
+     <label class="fld"><span>Email</span><input type="email" name="email" id="fEmail" autocomplete="email" required aria-describedby="fEmail-e"><span class="err" id="fEmail-e">Please enter a valid email address.</span></label>
+    </div>
+    <label class="fld"><span>Anything we should know? <em>(optional)</em></span><textarea name="notes" rows="3" placeholder="e.g. nervous with dryers, senior cat, previous bad experience"></textarea></label>
+    <button class="btn" type="submit" id="submit">Request this slot</button>
+    <div class="status" id="fstatus" role="status" aria-live="polite"></div>
+   </form>
+  </div>
+ </section>
+
+ <section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+   <div class="h"><p class="eyebrow">FAQ</p><h2 id="faq-h">Before you book</h2></div>
+   <div class="list">
+    <details><summary>Do you sedate cats?</summary><p>No. If a cat is too stressed to continue safely, we stop and call you. For severe matting that needs sedation, we'll suggest seeing your vet.</p></details>
+    <details><summary>Does my cat need to be vaccinated?</summary><p>Please make sure core vaccinations are up to date. We may ask to see the record on a first visit.</p></details>
+    <details><summary>How often should my cat be groomed?</summary><p>Long-haired cats usually every 6 to 8 weeks; short-haired cats every 2 to 3 months, mostly for de-shedding and nails.</p></details>
+    <details><summary>Can I stay with my cat?</summary><p>Some cats settle better without their owner in the room. You're welcome to stay for drop-off, and we'll message you a photo when they're done.</p></details>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fl"><b>Whisker &amp; Comb</b><p>Cat-only grooming in Upper Thomson. One cat at a time, no dogs, no sedation.</p></div>
+  <div class="fc"><h3>Hours</h3><ul><li>Tue – Thu 10am – 7pm</li><li>Fri 10am – 8pm</li><li>Sat 9am – 6pm</li><li>Sun 9am – 5pm</li><li>Mon closed</li></ul></div>
+  <div class="fc"><h3>Salon</h3><ul><li><a href="#prices">Prices</a></li><li><a href="#visit">Your cat's visit</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+  <div class="fc"><h3>Contact</h3><ul><li><a href="#book">Book a groom</a></li><li><a href="mailto:hello@example.com">hello@example.com</a></li></ul></div>
+  <div class="legal"><span>Whisker &amp; Comb is a fictional business. Photography from Unsplash.</span><span>Portfolio demo designed and built by <a href="mailto:hellonorthlinedigital.com@gmail.com">Northline Digital</a></span></div>
+ </div>
+</footer>
+
+<div class="mbook" id="mbook"><a class="btn" href="#book">Book a groom</a></div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// Singapore time helpers
+const H={0:[9,17],1:null,2:[10,19],3:[10,19],4:[10,19],5:[10,20],6:[9,18]};
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const sgNow=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Singapore'}));
+const fmt=h=>{const ap=h>=12?'pm':'am';const x=h%12||12;return x+ap};
+const now=sgNow(),d=now.getDay(),hr=now.getHours()+now.getMinutes()/60,t=H[d];
+$(`#ht tr[data-d="${d}"]`).classList.add('today');
+let msg,open=false;
+if(t&&hr>=t[0]&&hr<t[1]){msg=`Open now · until ${fmt(t[1])} today`;open=true}
+else if(t&&hr<t[0])msg=`Closed now · opens today at ${fmt(t[0])}`;
+else{let n=(d+1)%7;while(!H[n])n=(n+1)%7;msg=`Closed now · opens ${n===(d+1)%7?'tomorrow':DAYS[n]} at ${fmt(H[n][0])}`}
+$('#status').textContent=msg;$('#dot').classList.toggle('closed',!open);
+
+// header nav
+const nav=$('#nav'),mb=$('#menuBtn'),hd=$('#hd');
+function setMenu(o){if(o)document.documentElement.style.setProperty('--navtop',hd.getBoundingClientRect().bottom+'px');nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':''}
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+matchMedia('(min-width:861px)').addEventListener('change',()=>setMenu(false));
+
+// mobile book button
+const mbook=$('#mbook'),bookSec=$('#book');let bookVis=false;
+new IntersectionObserver(e=>{bookVis=e[0].isIntersecting;sc()}).observe(bookSec);
+function sc(){mbook.classList.toggle('show',scrollY>innerHeight*.9&&!bookVis)}
+addEventListener('scroll',sc,{passive:true});
+
+// reveal
+if(matchMedia('(prefers-reduced-motion:no-preference)').matches&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ $$('.rv').forEach(el=>io.observe(el));
+}else $$('.rv').forEach(el=>el.classList.add('in'));
+
+// price list -> booking
+$$('.choose').forEach(b=>b.addEventListener('click',()=>{$('#svc').value=b.dataset.svc;bookSec.scrollIntoView();setTimeout(()=>$('#date').focus({preventScroll:true}),400)}));
+
+// slots by day (illustrative availability)
+const di=$('#date'),slotsEl=$('#slots'),slotN=$('#slot-n');
+const iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+const tm=sgNow();tm.setDate(tm.getDate()+1);di.min=iso(tm);
+const mx=sgNow();mx.setDate(mx.getDate()+42);di.max=iso(mx);
+function slotsFor(dateStr){
+ const dt=new Date(dateStr+'T12:00:00');const h=H[dt.getDay()];if(!h)return null;
+ const out=[];for(let x=h[0];x+1.5<=h[1];x+=1.5)out.push(x);
+ const seed=dt.getDate()*7+dt.getMonth();
+ return out.map((x,i)=>({x,taken:(seed+i*3)%5===0}));
+}
+function lab(x){const h=Math.floor(x),m=x%1?'30':'00';return (h%12||12)+':'+m+(h>=12?'pm':'am')}
+function renderSlots(){
+ slotsEl.innerHTML='';const v=di.value;
+ if(!v){slotN.textContent='Choose a date to see times.';return}
+ const s=slotsFor(v);
+ if(!s){markDate(true);slotN.textContent='';return}
+ markDate(false);let first=true;
+ s.forEach(({x,taken})=>{const l=document.createElement('label');l.className='slot';const id='s'+String(x).replace('.','_');
+  l.innerHTML=`<input type="radio" name="time" value="${lab(x)}" ${taken?'disabled':''}><span>${lab(x)}</span>`;
+  if(!taken&&first){l.querySelector('input').checked=true;first=false}slotsEl.appendChild(l)});
+ slotN.textContent='Crossed-out times are already booked.';
+}
+function markDate(bad){di.setAttribute('aria-invalid',bad);$('#date-e').classList.toggle('on',bad)}
+di.addEventListener('change',renderSlots);
+di.value=iso(tm);if(!slotsFor(di.value)){tm.setDate(tm.getDate()+1);di.value=iso(tm)}renderSlots();
+
+// form
+const f=$('#bf'),btn=$('#submit'),st=$('#fstatus');
+const req=[['fCat',el=>el.value.trim()!==''],['fName',el=>el.value.trim()!==''],['fEmail',el=>el.value.trim()!==''&&el.validity.valid]];
+function mark(id,bad){const el=document.getElementById(id);el.setAttribute('aria-invalid',bad);document.getElementById(id+'-e').classList.toggle('on',bad)}
+req.forEach(([id,fn])=>document.getElementById(id).addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')mark(id,!fn(e.target))}));
+const LOCAL=!/\.netlify\.app$/.test(location.hostname);
+function say(k,tl,m){st.className='status on '+k;st.innerHTML='<b>'+tl+'</b>'+m}
+f.addEventListener('submit',async e=>{
+ e.preventDefault();let first=null;
+ const dBad=!di.value||!slotsFor(di.value);markDate(dBad);if(dBad)first=di;
+ req.forEach(([id,fn])=>{const el=document.getElementById(id),bad=!fn(el);mark(id,bad);if(bad&&!first)first=el});
+ if(first){first.focus();return}
+ btn.disabled=true;btn.textContent='Sending…';
+ if(LOCAL){say('demo','Demo only: nothing was sent.','This is a design demo for a fictional business, so the form isn\'t connected to an inbox. On a live site, this form sends the booking request by email.');btn.disabled=false;btn.textContent='Request this slot';return}
+ try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});if(!r.ok)throw 0;
+  say('ok','Request sent.','We\'ll email you to confirm the slot, usually the same day. It isn\'t booked until we confirm.');btn.hidden=true;
+ }catch(_){say('bad','Sorry, that didn\'t go through.','Please try again, or email hello@example.com.');btn.disabled=false;btn.textContent='Request this slot'}
+});
+})();
+</script>
+</body>
+</html>

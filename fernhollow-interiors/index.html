@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernhollow – Renovation &amp; Built-in Carpentry, Singapore</title>
+<meta name="description" content="Renovation and built-in carpentry for HDB flats, condos and landed homes. Site visit, itemised quotation, design, permits, works and handover by one team. (Portfolio demo by Northline Digital.)">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Fernhollow – Renovation & Built-in Carpentry">
+<meta property="og:description" content="One team from the first measurement to the defects check. Portfolio demo by Northline Digital.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&h=630&q=70">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#f2efe9;--paper-2:#e9e4da;--ink:#1c1b19;--ink-2:#4a463f;--mute:#736d62;--line:#d6cfc2;
+ --green:#2d4b3e;--green-2:#223a30;--timber:#9a6a44;--err:#a3322a;
+ --max:1240px;--gut:clamp(20px,4vw,48px)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+
+/* utility strip */
+.util{background:var(--ink);color:#cfc8bb;font-size:13px}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}
+.util a{color:#fff;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
+.util .hide-s{white-space:nowrap}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid transparent;transition:border-color .2s}
+.hdr.scrolled{border-bottom-color:var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:76px;gap:40px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-weight:600;font-size:22px;letter-spacing:-.02em}
+.brand span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:5px}
+.nav{display:flex;gap:30px;list-style:none;margin-left:auto}
+.nav a{text-decoration:none;font-size:15px;color:var(--ink-2);padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s}
+.nav a:hover{color:var(--ink);background-size:100% 1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 15px/1 "Schibsted Grotesk",sans-serif;text-decoration:none;padding:15px 22px;border-radius:3px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer;transition:background .2s,border-color .2s;min-height:48px}
+.btn:hover{background:var(--green-2);border-color:var(--green-2)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn svg{transition:transform .2s}.btn:hover svg{transform:translateX(3px)}
+.menu-btn{display:none;margin-left:auto;background:none;border:0;font:500 15px "Schibsted Grotesk",sans-serif;cursor:pointer;padding:10px 0;color:var(--ink);min-height:44px}
+
+/* hero */
+.hero{padding:40px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;align-items:end}
+.hero-text{grid-column:1/7;padding-bottom:8px}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:28px}
+.hero h1{font-weight:500;font-size:clamp(40px,4.6vw,66px);line-height:1.03;letter-spacing:-.035em;margin-bottom:28px;max-width:11em;text-wrap:balance}
+.hero p.lead{font-size:19px;line-height:1.55;color:var(--ink-2);max-width:31em;margin-bottom:36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.txtlink{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:none;padding:12px 4px;border-bottom:1px solid var(--ink)}
+.txtlink:hover{color:var(--green);border-color:var(--green)}
+.hero-img{grid-column:7/13;grid-row:1;position:relative;margin:0}
+.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
+.cap{font-size:13px;color:var(--mute);margin-top:12px;display:flex;justify-content:space-between;gap:16px}
+.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;border-top:1px solid var(--ink);padding-top:20px}
+.facts dt{font-size:13px;color:var(--mute);margin-bottom:6px}
+.facts dd{font-size:15px;line-height:1.45}
+
+/* services */
+.services{padding:110px 0;border-top:1px solid var(--line)}
+.services .wrap{display:grid;grid-template-columns:4fr 8fr;gap:24px 64px}
+.sec-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+h2{font-weight:500;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.services aside{position:sticky;top:110px;align-self:start}
+.services aside p{color:var(--ink-2);margin-top:20px;max-width:24em}
+.svc-list{list-style:none;border-top:1px solid var(--ink)}
+.svc{display:grid;grid-template-columns:56px 1fr 1.25fr;gap:8px 28px;padding:28px 0;border-bottom:1px solid var(--line)}
+.svc .n{font-size:14px;color:var(--mute);padding-top:5px;font-feature-settings:"tnum" 1}
+.svc h3{font-weight:500;font-size:22px;letter-spacing:-.015em;line-height:1.25}
+.svc p{color:var(--ink-2);font-size:16px}
+.svc .inc{grid-column:3;font-size:14px;color:var(--mute);margin-top:6px}
+
+/* work */
+.work{padding:110px 0;background:var(--paper-2)}
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.work-head p{color:var(--ink-2);max-width:30em;margin-top:16px}
+.filters{display:flex;gap:4px;flex-wrap:wrap}
+.filters button{font:400 15px "Schibsted Grotesk",sans-serif;background:none;border:0;padding:10px 14px;color:var(--mute);cursor:pointer;border-bottom:1px solid transparent;min-height:44px}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:40px 24px}
+.gal figure{margin:0}
+.gal figure[hidden]{display:none}
+.gal .ph{overflow:hidden;background:var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover img{transform:scale(1.025)}
+.gal figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:15px}
+.gal figcaption span{color:var(--mute);font-size:14px;text-align:right}
+.g1{grid-column:1/9}.g1 .ph{aspect-ratio:3/2}
+.g2{grid-column:9/13}.g2 .ph{aspect-ratio:3/4}
+.g3{grid-column:1/5}.g3 .ph{aspect-ratio:4/5}
+.g4{grid-column:5/13}.g4 .ph{aspect-ratio:16/10}
+.gal.filtered figure{grid-column:span 6;grid-row:auto}
+.gal.filtered .ph{aspect-ratio:4/3}
+.empty{grid-column:1/-1;color:var(--mute)}
+
+/* workshop */
+.shop{position:relative;color:#fff;background:var(--ink)}
+.shop img{width:100%;height:min(86vh,760px);object-fit:cover;opacity:.55}
+.shop .over{position:absolute;inset:0;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(28,27,25,0) 30%,rgba(28,27,25,.75))}
+.shop .over .wrap{width:100%;padding-bottom:72px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
+.shop h2{grid-column:1/6}
+.shop .cols{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:15px;color:#e4ded3}
+.shop .cols h3{font-weight:500;font-size:16px;color:#fff;margin-bottom:6px}
+
+/* process */
+.process{padding:120px 0}
+.process .top{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:64px}
+.process .top > div{grid-column:1/7}
+.process .top p.side{grid-column:8/13;color:var(--ink-2);align-self:end}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);counter-reset:s}
+.steps li{padding:24px 24px 0 0;position:relative}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-size:14px;color:var(--mute);display:block;margin-bottom:28px;font-feature-settings:"tnum" 1}
+.steps li::after{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.steps h3{font-weight:500;font-size:19px;margin-bottom:8px;letter-spacing:-.01em}
+.steps p{font-size:15px;color:var(--ink-2)}
+.steps .when{display:block;font-size:13px;color:var(--green);margin-top:12px;font-weight:500}
+
+/* quotation sample */
+.quote-sample{padding:0 0 120px}
+.quote-sample .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.qs-img{grid-column:1/6;margin:0}
+.qs-img img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.qs-body{grid-column:7/13}
+.qs-body > p{color:var(--ink-2);margin:20px 0 32px;max-width:30em}
+.sheet{background:#fff;border:1px solid var(--line);padding:28px 30px;font-size:14px;box-shadow:0 18px 40px -28px rgba(28,27,25,.35)}
+.sheet .sh{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:6px;font-size:13px;color:var(--mute)}
+.sheet .sh b{color:var(--ink);font-weight:600;font-size:14px}
+.sheet table{width:100%;border-collapse:collapse}
+
+.sheet th{text-align:left;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding:12px 0 8px}
+.sheet td{padding:9px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.sheet td:nth-child(2),.sheet th:nth-child(2){text-align:right;white-space:nowrap;padding-left:16px}
+.sheet .sec td{font-weight:600;border-bottom:0;padding-top:16px}
+.sheet small{color:var(--mute);display:block;font-size:12.5px}
+.sheet .note{font-size:12.5px;color:var(--mute);margin-top:14px}
+
+/* area + faq */
+.info{padding:110px 0;border-top:1px solid var(--line)}
+.info .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.area{grid-column:1/5}
+.area p{color:var(--ink-2);margin:18px 0 26px}
+.area dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:15px;border-top:1px solid var(--line);padding-top:18px}
+.area dt{color:var(--mute)}
+.faq{grid-column:6/13}
+.faq h2{margin-bottom:28px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:22px 0;font-size:18px;font-weight:500;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:14px;height:14px;position:relative;margin-top:7px}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;background:var(--ink);left:0;top:6px;width:14px;height:1.5px;transition:transform .25s}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .a{padding:0 40px 24px 0;color:var(--ink-2);max-width:40em}
+
+/* quote form */
+.enquire{background:var(--ink);color:#e9e4da;padding:120px 0}
+.enquire .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.enq-text{grid-column:1/5}
+.enquire h2{color:#fff}
+.enquire .sec-label{color:#9b9488}
+.enq-text > p{margin:20px 0 32px;color:#c3bcaf}
+.enq-text dl{font-size:15px;display:grid;gap:18px;border-top:1px solid #3a3833;padding-top:22px}
+.enq-text dt{color:#9b9488;font-size:13px;margin-bottom:2px}
+.enq-text a{color:#fff}
+form.q{grid-column:6/13;background:var(--paper);color:var(--ink);padding:40px}
+.prog{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);padding-bottom:14px}
+.prog b{color:var(--ink);font-weight:500}
+.bar{height:2px;background:var(--line);margin-bottom:30px}
+.bar i{display:block;height:2px;background:var(--green);width:25%;transition:width .3s}
+fieldset{border:0;min-width:0}
+fieldset[hidden]{display:none}
+legend{font-size:24px;font-weight:500;letter-spacing:-.02em;margin-bottom:22px;line-height:1.2}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:24px}
+.opt{position:relative;display:block}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+.opt span{display:block;border:1px solid var(--line);background:#fff;padding:16px 18px;font-size:16px;transition:border-color .15s}
+.opt input:checked+span{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.opt input:focus-visible+span{outline:2px solid var(--green);outline-offset:2px}
+.fld{display:block;margin-bottom:20px}
+.fld > span:first-child{display:block;font-size:14px;font-weight:500;margin-bottom:8px}
+.fld em{font-style:normal;color:var(--mute);font-weight:400}
+.fld input:not([type=file]),.fld select,.fld textarea{width:100%;font:400 16px "Schibsted Grotesk",sans-serif;padding:14px;border:1px solid var(--line);background:#fff;border-radius:2px;color:var(--ink)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+.fld [aria-invalid=true]{border-color:var(--err)!important;box-shadow:0 0 0 1px var(--err)!important}
+.hint{font-size:13px;color:var(--mute);margin-top:6px;display:block}
+.err{font-size:13px;color:var(--err);margin-top:6px;display:none}
+.err.on{display:block}
+.file{border:1px dashed var(--mute);padding:16px;background:#fff}
+.file input{font:400 14px "Schibsted Grotesk",sans-serif;max-width:100%}
+.form-nav{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:12px}
+.back{background:none;border:0;font:400 15px "Schibsted Grotesk",sans-serif;color:var(--mute);cursor:pointer;padding:12px 0;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.status{margin-top:22px;padding:16px 18px;font-size:15px;display:none;border-left:3px solid}
+.status.on{display:block}
+.status.ok{background:#e7eee9;border-color:var(--green)}
+.status.demo{background:#f1ece1;border-color:var(--timber)}
+.status.bad{background:#f6e3e0;border-color:var(--err)}
+.status b{display:block;font-weight:600;margin-bottom:2px}
+
+/* footer */
+footer{background:var(--ink);color:#a8a195;border-top:1px solid #34322e;padding:56px 0 40px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:32px 24px}
+footer .fb{grid-column:1/5}
+footer .fb b{color:#fff;font-size:22px;font-weight:600;letter-spacing:-.02em;display:block;margin-bottom:10px}
+footer .fc{grid-column:span 2}
+footer h3{font-weight:500;color:#fff;font-size:14px;margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:6px}
+footer a{color:#d9d3c8;text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .legal{grid-column:1/-1;border-top:1px solid #34322e;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+
+.mbar{display:none}
+
+@media (prefers-reduced-motion:no-preference){
+ .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+ .rv.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+@media (max-width:1024px){
+ .hdr .wrap{gap:28px}
+ .nav{gap:20px}
+ .hero-text{grid-column:1/8}
+ .hero-img{grid-column:8/13}
+ .facts{grid-template-columns:1fr 1fr;margin-top:48px}
+ .services .wrap{grid-template-columns:1fr}
+ .services aside{position:static}
+ .steps{grid-template-columns:repeat(3,1fr);gap:40px 0}
+ .shop img{height:auto;aspect-ratio:4/5}
+ .shop .over .wrap{grid-template-columns:1fr}
+ .shop h2,.shop .cols{grid-column:auto}
+ .qs-img{grid-column:1/5}.qs-body{grid-column:5/13}
+ .area,.faq,.enq-text,form.q{grid-column:1/-1}
+ .faq{margin-top:48px}
+ .enq-text{max-width:600px;margin-bottom:24px}
+ footer .fb{grid-column:1/-1}footer .fc{grid-column:span 4}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .util .hide-s{display:none}
+ .hdr .wrap{height:64px}
+ .nav,.hdr .wrap > .btn{display:none}
+ .menu-btn{display:block}
+ .nav.open{display:flex;position:fixed;inset:var(--navtop,64px) 0 0 0;background:var(--paper);flex-direction:column;gap:0;padding:12px var(--gut) 32px;margin:0;z-index:39;overflow:auto}
+ .nav.open li{border-bottom:1px solid var(--line)}
+ .nav.open a{display:block;font-size:24px;padding:18px 0;color:var(--ink);background:none}
+ .nav.open .mcta{border:0;padding-top:24px}
+ .nav.open .mcta a{font-size:16px;display:flex;color:#fff;padding:15px 22px;background:var(--green)}
+ .hero{padding:24px 0 72px}
+ .hero .wrap{display:flex;flex-direction:column;align-items:stretch}
+ .kicker{margin-bottom:18px}
+ .hero h1{font-size:clamp(36px,10.5vw,46px);margin-bottom:20px}
+ .hero p.lead{font-size:17px;margin-bottom:28px}
+ .hero-img{order:3;margin:40px calc(var(--gut) * -1) 0}
+ .hero-img img{aspect-ratio:4/3;object-position:50% 70%}
+ .hero-img .cap{padding:0 var(--gut);flex-direction:column;gap:0}
+ .facts{order:4;grid-template-columns:1fr;gap:14px;margin-top:36px}
+ .facts div{display:grid;grid-template-columns:8.5em 1fr;gap:12px}
+ .facts dt{margin:0}
+ .services,.work,.info{padding:72px 0}
+ .svc{grid-template-columns:36px 1fr;padding:22px 0}
+ .svc p,.svc .inc{grid-column:2}
+ .gal{gap:32px}
+ .gal figure,.gal.filtered figure{grid-column:1/-1;grid-row:auto}
+ .g1 .ph,.g2 .ph,.g3 .ph,.g4 .ph{aspect-ratio:4/3}
+ .gal figcaption{flex-direction:column;gap:2px}
+ .gal figcaption span{text-align:left}
+ .shop{display:flex;flex-direction:column}
+ .shop img{aspect-ratio:4/3;opacity:1}
+ .shop .over{position:static;background:none}
+ .shop .over .wrap{padding-top:40px;padding-bottom:56px;gap:24px}
+ .shop .cols{grid-template-columns:1fr;gap:18px}
+ .process{padding:80px 0}
+ .process .top{display:block;margin-bottom:40px}
+ .process .top p.side{margin-top:16px}
+ .steps{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--ink);gap:0;margin-left:4px}
+ .steps li{padding:0 0 36px 28px}
+ .steps li::after{top:4px;left:-5px}
+ .steps li::before{margin-bottom:6px}
+ .quote-sample{padding-bottom:80px}
+ .quote-sample .wrap{display:flex;flex-direction:column;gap:36px}
+ .qs-img img{aspect-ratio:16/10}
+ .sheet{padding:20px 16px;font-size:13.5px}
+ .sheet .sh{flex-direction:column;gap:2px}
+ .enquire{padding:80px 0 96px}
+ form.q{padding:26px 18px}
+ .opts{grid-template-columns:1fr 1fr}
+ footer .fc{grid-column:span 6}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s;visibility:hidden}
+ .mbar.show{transform:none;visibility:visible}
+ .mbar .btn{flex:1}
+ footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="util" role="note">
+ <div class="wrap">
+  <span>Portfolio demo by <a href="mailto:hellonorthlinedigital.com@gmail.com">Northline Digital</a>. Fernhollow is a fictional company; photos are stock.</span>
+  <span class="hide-s">Showroom open Tue – Sat, 10am – 7pm</span>
+ </div>
+</div>
+
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="brand" href="#main" aria-label="Fernhollow, back to top"><b>Fernhollow</b><span>Renovation &amp; Carpentry</span></a>
+  <nav aria-label="Main" style="margin-left:auto">
+   <ul class="nav" id="nav">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Our work</a></li>
+    <li><a href="#process">How it works</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li class="mcta" hidden><a class="btn" href="#quote">Request a quote</a></li>
+   </ul>
+  </nav>
+  <a class="btn" href="#quote">Request a quote</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+ </div>
+</header>
+
+<main id="main">
+ <section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+   <div class="hero-text">
+    <p class="kicker">HDB · Condo · Landed</p>
+    <h1 id="h1">Renovation and built&#8209;in carpentry for Singapore homes.</h1>
+    <p class="lead">We measure, design, make the carpentry in our own workshop and run the works on site. One team, from the first site visit to the defects check after you move in.</p>
+    <div class="ctas">
+     <a class="btn" href="#quote">Request a quote
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+     <a class="txtlink" href="#work">View our work</a>
+    </div>
+   </div>
+   <figure class="hero-img">
+    <img src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1100&q=75"
+         srcset="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1100&q=75 1100w, https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1600&q=72 1600w"
+         sizes="(max-width:760px) 100vw, 46vw" width="1100" height="1650" alt="Long galley kitchen with full-height oak cabinets and a pale stone worktop, opening onto a garden" fetchpriority="high">
+    <figcaption class="cap"><span>Galley kitchen, full-height oak veneer cabinets</span><span>Landed, terrace</span></figcaption>
+   </figure>
+   <dl class="facts">
+    <div><dt>4-room HDB, full reno</dt><dd>Usually 8 – 10 weeks on site</dd></div>
+    <div><dt>Quotation</dt><dd>Itemised, within 5 working days of the site visit</dd></div>
+    <div><dt>HDB permits</dt><dd>Applied for and tracked by us</dd></div>
+    <div><dt>After handover</dt><dd>Defects check one month after you move in</dd></div>
+   </dl>
+  </div>
+ </section>
+
+ <section class="services" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+   <aside>
+    <p class="sec-label">Services</p>
+    <h2 id="svc-h">Whole homes, or the rooms that need it most.</h2>
+    <p>Most of our work is full renovation of resale flats and new keys. We also take on kitchens, bathrooms and carpentry on their own.</p>
+   </aside>
+   <ol class="svc-list">
+    <li class="svc"><span class="n">01</span><h3>Whole-home renovation</h3><p>Layout changes, hacking and building walls, electrical rewiring, flooring, ceilings, carpentry and painting, scheduled as one job.</p><p class="inc">Typical for resale HDB and older condos.</p></li>
+    <li class="svc"><span class="n">02</span><h3>Kitchens</h3><p>Cabinets built to the centimetre, worktops in quartz, sintered stone or solid surface, and plumbing and power points moved to suit how you cook.</p><p class="inc">Includes appliance cut-outs and hob and hood coordination.</p></li>
+    <li class="svc"><span class="n">03</span><h3>Bathrooms</h3><p>Full strip-out to waterproofing, new tiles, vanity and fittings. Where water has got under old tiles, we replace the screed rather than tile over it.</p><p class="inc">Overlay tiling quoted separately where the floor is sound.</p></li>
+    <li class="svc"><span class="n">04</span><h3>Built-in carpentry</h3><p>Wardrobes, TV and feature walls, study desks, shoe cabinets and storage platforms, made in our Kaki Bukit workshop.</p><p class="inc">Plywood carcasses as standard; laminate or veneer finishes.</p></li>
+    <li class="svc"><span class="n">05</span><h3>Electrical &amp; lighting</h3><p>Rewiring, extra power points, and lighting plans with cove and track lights, signed off by a licensed electrician.</p><p class="inc">Often combined with a ceiling or kitchen job.</p></li>
+    <li class="svc"><span class="n">06</span><h3>Flooring &amp; walls</h3><p>Vinyl, engineered timber or tiles laid over existing floors where possible, plus skim coating and repainting.</p><p class="inc">A refresh without hacking.</p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+   <div class="work-head">
+    <div>
+     <p class="sec-label">Our work</p>
+     <h2 id="work-h">Recent projects</h2>
+     <p>A few rooms from recent jobs. Ask for the full photo set of a project similar to yours.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects by room">
+     <button type="button" aria-pressed="true" data-f="all">All</button>
+     <button type="button" aria-pressed="false" data-f="kitchen">Kitchens</button>
+     <button type="button" aria-pressed="false" data-f="bath">Bathrooms</button>
+     <button type="button" aria-pressed="false" data-f="living">Living</button>
+     <button type="button" aria-pressed="false" data-f="carpentry">Carpentry</button>
+    </div>
+   </div>
+   <div class="gal" id="gal">
+    <figure class="g1 rv" data-k="kitchen">
+     <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1666003449012-61951d621555?auto=format&fit=crop&w=1300&q=72" width="1300" height="867" alt="Kitchen island in light oak with a white stone top and three bar stools"></div>
+     <figcaption>Kitchen island and tall appliance wall<span>Condo, 3-bedroom</span></figcaption>
+    </figure>
+    <figure class="g2 rv" data-k="bath">
+     <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1661107259637-4e1c55462428?auto=format&fit=crop&w=900&q=72" width="900" height="1350" alt="Bathroom with large-format stone-look tiles, a floating timber vanity and a round mirror"></div>
+     <figcaption>Master bath, full strip-out<span>Resale HDB, 5-room</span></figcaption>
+    </figure>
+    <figure class="g3 rv" data-k="living">
+     <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1637412816281-f80ec9948fea?auto=format&fit=crop&w=800&q=72" width="800" height="800" alt="Living room corner with a linen sofa, a slim console and a vase of branches"></div>
+     <figcaption>Living room refresh<span>Condo, 2-bedroom</span></figcaption>
+    </figure>
+    <figure class="g4 rv" data-k="carpentry">
+     <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1653644769600-40fbb9e6edec?auto=format&fit=crop&w=1300&q=72" width="1300" height="731" alt="Walnut-toned wall panelling with a built-in counter and concealed strip lighting"></div>
+     <figcaption>Panelled wall, concealed LED<span>Landed, semi-D</span></figcaption>
+    </figure>
+    <p class="empty" id="empty" hidden>No projects in this category yet.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="shop" aria-labelledby="shop-h">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1683115100702-af818681184d?auto=format&fit=crop&w=2000&q=70" srcset="https://images.unsplash.com/photo-1683115100702-af818681184d?auto=format&fit=crop&w=900&q=70 900w, https://images.unsplash.com/photo-1683115100702-af818681184d?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" width="2000" height="1324" alt="A plywood cabinet carcass clamped on a workbench in a carpentry workshop">
+  <div class="over">
+   <div class="wrap">
+    <h2 id="shop-h">Carpentry made in our own workshop, not subcontracted.</h2>
+    <div class="cols">
+     <div><h3>Measured after wet works</h3><p>We measure again after hacking and plastering, so cabinets fit the walls as they actually are.</p></div>
+     <div><h3>Plywood as standard</h3><p>Carcasses are plywood rather than particle board. It holds screws better and copes with humidity.</p></div>
+     <div><h3>Real samples</h3><p>Laminate and veneer boards are at the showroom, so you choose from the actual board, not a photo of it.</p></div>
+     <div><h3>Same team installs</h3><p>The carpenters who build your cabinets install them, so fit issues get fixed on the spot.</p></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="process" id="process" aria-labelledby="proc-h">
+  <div class="wrap">
+   <div class="top">
+    <div><p class="sec-label">How it works</p><h2 id="proc-h">From site visit to handover</h2></div>
+    <p class="side">You'll always know what happens next and roughly when. During works you'll hear from your project lead at least once a week, with photos.</p>
+   </div>
+   <ol class="steps">
+    <li><h3>Site visit</h3><p>We measure, check the walls and wiring, and talk through how you use the space.</p><span class="when">About an hour, no charge</span></li>
+    <li><h3>Quotation</h3><p>Itemised, with quantities and materials on every line, so you can compare it properly.</p><span class="when">Within 5 working days</span></li>
+    <li><h3>Design</h3><p>Layout plan, carpentry drawings and 3D views of the main rooms, revised until it's right.</p><span class="when">2 – 3 weeks</span></li>
+    <li><h3>Permits &amp; works</h3><p>We apply for HDB or MCST approval, then schedule hacking, wet works, carpentry and finishing.</p><span class="when">Weekly photo updates</span></li>
+    <li><h3>Handover</h3><p>Final clean and walk-through. We come back a month later to check for defects.</p><span class="when">One-month defects check</span></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="quote-sample" aria-labelledby="qs-h">
+  <div class="wrap">
+   <figure class="qs-img rv">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1667400104764-a5fd01a919b0?auto=format&fit=crop&w=900&q=72" width="900" height="1200" alt="A hand holding a fan of colour samples over a printed floor plan">
+   </figure>
+   <div class="qs-body">
+    <p class="sec-label">Quotations</p>
+    <h2 id="qs-h">A quotation you can actually read.</h2>
+    <p>Every line says what's being done, how much of it, and in what material. No lump-sum lines for carpentry. This is an excerpt from a kitchen quotation.</p>
+    <div class="sheet" role="figure" aria-label="Sample quotation excerpt">
+     <div class="sh"><b>Quotation excerpt: Kitchen</b><span>Sample · 4-room resale HDB</span></div>
+     <table>
+      <thead><tr><th scope="col">Item</th><th scope="col">S$</th></tr></thead>
+      <tbody>
+       <tr class="sec"><td colspan="2">Hacking &amp; wet works</td></tr>
+       <tr><td>Hack existing wall and floor tiles, dispose of debris<small>Approx. 9 m² floor, 22 m² wall</small></td><td>1,450</td></tr>
+       <tr><td>Waterproofing membrane and new screed<small>Including 24-hour ponding test</small></td><td>980</td></tr>
+       <tr class="sec"><td colspan="2">Carpentry</td></tr>
+       <tr><td>Bottom cabinets, plywood carcass, laminate finish<small>3.4 m run, soft-close hinges</small></td><td>2,720</td></tr>
+       <tr><td>Top cabinets with LED strip under<small>2.6 m run</small></td><td>1,690</td></tr>
+       <tr><td>Quartz worktop, 20 mm, hob and sink cut-outs<small>3.4 m, colour to be selected</small></td><td>1,850</td></tr>
+      </tbody>
+     </table>
+     <p class="note">Figures are illustrative for this fictional company.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="info" aria-label="Service area and frequently asked questions">
+  <div class="wrap">
+   <div class="area">
+    <p class="sec-label">Where we work</p>
+    <h2>Across Singapore</h2>
+    <p>We take on homes island-wide. The showroom has our laminate, veneer, tile and worktop samples. Book a visit so a designer is free to walk you through them.</p>
+    <dl>
+     <dt>Showroom</dt><dd>Kaki Bukit (fictional address)</dd>
+     <dt>Tue – Sat</dt><dd>10am – 7pm</dd>
+     <dt>Sun</dt><dd>By appointment</dd>
+     <dt>Mon &amp; PH</dt><dd>Closed</dd>
+    </dl>
+   </div>
+   <div class="faq" id="faq">
+    <p class="sec-label">FAQ</p>
+    <h2>Questions we're asked most</h2>
+    <details><summary>How long does a full renovation take?<i aria-hidden="true"></i></summary><div class="a"><p>For a 4-room resale HDB, usually 8 to 10 weeks on site once permits are approved. Design and permits add 3 to 5 weeks before that. Condos depend on MCST working hours, which can add time.</p></div></details>
+    <details><summary>Do you handle HDB renovation permits?<i aria-hidden="true"></i></summary><div class="a"><p>Yes. Hacking walls, changing bathroom floors and some window works need HDB approval. We submit the application, keep you updated, and don't start that work until it's approved.</p></div></details>
+    <details><summary>How are payments scheduled?<i aria-hidden="true"></i></summary><div class="a"><p>A deposit to confirm, progress payments tied to milestones (after wet works, after carpentry installation) and a final payment at handover. The schedule is written into the quotation before you sign.</p></div></details>
+    <details><summary>Can we stay in the flat during works?<i aria-hidden="true"></i></summary><div class="a"><p>For a kitchen or bathroom-only job, usually yes, with some noisy days. For a full renovation we'd recommend staying elsewhere during hacking and wet works.</p></div></details>
+    <details><summary>I already have a design. Can you quote for it?<i aria-hidden="true"></i></summary><div class="a"><p>Yes. Attach it to your quote request. We'll quote to the design as it is and point out anything we think won't work on site.</p></div></details>
+   </div>
+  </div>
+ </section>
+
+ <section class="enquire" id="quote" aria-labelledby="enq-h">
+  <div class="wrap">
+   <div class="enq-text">
+    <p class="sec-label">Request a quote</p>
+    <h2 id="enq-h">Tell us about your home.</h2>
+    <p>Four short steps. A floor plan helps us give you a useful reply. If you don't have one, a few phone photos of each room work too.</p>
+    <dl>
+     <div><dt>What happens next</dt><dd>A designer replies within 2 working days to arrange a site visit.</dd></div>
+     <div><dt>Prefer email?</dt><dd><a href="mailto:hello@example.com">hello@example.com</a> (demo address)</dd></div>
+    </dl>
+   </div>
+
+   <form class="q" id="q" name="fernhollow-quote" method="POST" data-netlify="true" netlify-honeypot="bot" enctype="multipart/form-data" novalidate>
+    <input type="hidden" name="form-name" value="fernhollow-quote">
+    <p hidden><label>Leave empty <input name="bot" tabindex="-1"></label></p>
+    <div class="prog" aria-hidden="true"><span>Step <b id="stepN">1</b> of 4</span><span id="stepName">Your home</span></div>
+    <div class="bar" aria-hidden="true"><i id="barI"></i></div>
+
+    <fieldset data-s="1">
+     <legend>What kind of home is it?</legend>
+     <div class="opts">
+      <label class="opt"><input type="radio" name="home" value="HDB flat" checked><span>HDB flat</span></label>
+      <label class="opt"><input type="radio" name="home" value="Condo"><span>Condo</span></label>
+      <label class="opt"><input type="radio" name="home" value="Landed"><span>Landed</span></label>
+      <label class="opt"><input type="radio" name="home" value="Commercial"><span>Office or shop</span></label>
+     </div>
+     <label class="fld"><span>Is it new, resale, or your current home?</span>
+      <select name="condition"><option>New keys (BTO or new launch)</option><option>Resale, just bought</option><option>Our current home</option></select>
+     </label>
+    </fieldset>
+
+    <fieldset data-s="2" hidden>
+     <legend>Scope, budget and timing</legend>
+     <div class="opts">
+      <label class="opt"><input type="radio" name="scope" value="Whole home" checked><span>Whole home</span></label>
+      <label class="opt"><input type="radio" name="scope" value="Kitchen"><span>Kitchen</span></label>
+      <label class="opt"><input type="radio" name="scope" value="Bathroom(s)"><span>Bathroom(s)</span></label>
+      <label class="opt"><input type="radio" name="scope" value="Carpentry only"><span>Carpentry only</span></label>
+     </div>
+     <label class="fld"><span>Rough budget</span>
+      <select name="budget"><option>Under S$30,000</option><option>S$30,000 – 60,000</option><option>S$60,000 – 100,000</option><option>Over S$100,000</option><option>Not sure yet</option></select>
+     </label>
+     <label class="fld"><span>When would you like to start?</span>
+      <select name="start"><option>Within 3 months</option><option>3 – 6 months</option><option>More than 6 months</option><option>I already have my keys</option></select>
+     </label>
+    </fieldset>
+
+    <fieldset data-s="3" hidden>
+     <legend>Your space</legend>
+     <div class="fld"><label for="plan"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:8px">Floor plan <em>(optional)</em></span></label>
+      <div class="file"><input type="file" name="floorplan" id="plan" accept=".pdf,.jpg,.jpeg,.png" aria-describedby="plan-h plan-e"></div>
+      <span class="hint" id="plan-h">PDF, JPG or PNG, up to 8 MB.</span>
+      <span class="err" id="plan-e">That file is over 8 MB. Please choose a smaller one.</span>
+     </div>
+     <label class="fld"><span>Anything we should know? <em>(optional)</em></span>
+      <textarea name="notes" rows="4" placeholder="e.g. Want to open up the kitchen, need much more storage, have two cats"></textarea>
+     </label>
+    </fieldset>
+
+    <fieldset data-s="4" hidden>
+     <legend>Where should we reply?</legend>
+     <label class="fld"><span>Your name</span>
+      <input type="text" name="name" id="fName" autocomplete="name" required aria-describedby="fName-e">
+      <span class="err" id="fName-e">Please enter your name.</span>
+     </label>
+     <label class="fld"><span>Email</span>
+      <input type="email" name="email" id="fEmail" autocomplete="email" required aria-describedby="fEmail-e">
+      <span class="err" id="fEmail-e">Please enter a valid email address.</span>
+     </label>
+     <label class="fld"><span>Area or postal district <em>(optional)</em></span>
+      <input type="text" name="area" autocomplete="off" placeholder="e.g. Tampines, D18">
+     </label>
+    </fieldset>
+
+    <div class="form-nav">
+     <button class="back" type="button" id="back" hidden>Back</button>
+     <button class="btn" type="button" id="next" style="margin-left:auto">Continue</button>
+    </div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fb"><b>Fernhollow</b><p>Renovation and built-in carpentry for HDB flats, condos and landed homes in Singapore.</p></div>
+  <div class="fc"><h3>Visit</h3><ul><li>Kaki Bukit (fictional)</li><li>Tue – Sat 10am – 7pm</li><li>Sun by appointment</li></ul></div>
+  <div class="fc"><h3>Site</h3><ul><li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#process">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+  <div class="fc"><h3>Contact</h3><ul><li><a href="#quote">Request a quote</a></li><li><a href="mailto:hello@example.com">hello@example.com</a></li></ul></div>
+  <div class="legal"><span>Fernhollow is a fictional company. Photography from Unsplash.</span><span>Portfolio demo designed and built by <a href="mailto:hellonorthlinedigital.com@gmail.com">Northline Digital</a></span></div>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn" href="#quote">Request a quote</a></div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const hdr=$('#hdr'),mbar=$('#mbar'),quote=$('#quote');
+let quoteVisible=false;
+new IntersectionObserver(e=>{quoteVisible=e[0].isIntersecting;onScroll()}).observe(quote);
+function onScroll(){const y=scrollY;hdr.classList.toggle('scrolled',y>8);mbar.classList.toggle('show',y>innerHeight*.8&&!quoteVisible)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const nav=$('#nav'),mb=$('#menuBtn'),mcta=$('.mcta');
+function setMenu(o){if(o)document.documentElement.style.setProperty('--navtop',hdr.getBoundingClientRect().bottom+'px');nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';mcta.hidden=!o;document.body.style.overflow=o?'hidden':''}
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+matchMedia('(min-width:761px)').addEventListener('change',()=>setMenu(false));
+
+if(matchMedia('(prefers-reduced-motion:no-preference)').matches&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ $$('.rv').forEach(el=>io.observe(el));
+}else $$('.rv').forEach(el=>el.classList.add('in'));
+
+const gal=$('#gal'),figs=$$('#gal figure');
+$$('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ $$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=b.dataset.f;let n=0;
+ figs.forEach(fg=>{const on=f==='all'||fg.dataset.k===f;fg.hidden=!on;if(on){n++;fg.classList.add('in')}});
+ gal.classList.toggle('filtered',f!=='all');$('#empty').hidden=n>0;
+}));
+
+const form=$('#q'),sets=$$('#q fieldset'),next=$('#next'),back=$('#back'),status=$('#status');
+const names=['Your home','Scope','Your space','Contact'];let step=1;
+function first(){return sets[step-1].querySelector('input:not([type=hidden]),select,textarea')}
+function show(){sets.forEach(s=>s.hidden=+s.dataset.s!==step);$('#stepN').textContent=step;$('#stepName').textContent=names[step-1];$('#barI').style.width=step*25+'%';back.hidden=step===1;next.textContent=step===4?'Send request':'Continue'}
+function mark(input,on){input.setAttribute('aria-invalid',on);document.getElementById(input.id+'-e').classList.toggle('on',on)}
+function validStep(){
+ if(step===3){const f=$('#plan').files[0];const big=!!f&&f.size>8*1024*1024;mark($('#plan'),big);return !big}
+ if(step===4){const n=$('#fName'),e=$('#fEmail');const nb=!n.value.trim(),eb=!e.value.trim()||!e.validity.valid;mark(n,nb);mark(e,eb);if(nb)n.focus();else if(eb)e.focus();return !nb&&!eb}
+ return true}
+['#fName','#fEmail'].forEach(s=>$(s).addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')mark(e.target,s==='#fName'?!e.target.value.trim():!e.target.validity.valid||!e.target.value.trim())}));
+$('#plan').addEventListener('change',validStep);
+back.addEventListener('click',()=>{step--;show();first().focus()});
+next.addEventListener('click',()=>{if(!validStep())return;if(step<4){step++;show();first().focus();return}send()});
+form.addEventListener('submit',e=>{e.preventDefault();next.click()});
+const LOCAL=!/\.netlify\.app$/.test(location.hostname);
+function say(kind,title,msg){status.className='status on '+kind;status.innerHTML='<b>'+title+'</b>'+msg}
+async function send(){
+ next.disabled=true;next.textContent='Sending…';
+ if(LOCAL){say('demo','Demo only: nothing was sent.','This is a design demo for a fictional business, so the form isn\'t connected to an inbox. On a live site, this form delivers the request and floor plan by email.');next.textContent='Send request';next.disabled=false;return}
+ try{const r=await fetch('/',{method:'POST',body:new FormData(form)});if(!r.ok)throw 0;
+  say('ok','Thanks, your request has been sent.','A designer will reply within 2 working days to arrange a site visit.');next.hidden=true;back.hidden=true;
+ }catch(_){say('bad','Sorry, that didn\'t go through.','Please check your connection and try again, or email hello@example.com.');next.disabled=false;next.textContent='Send request'}
+}
+show();
+})();
+</script>
+</body>
+</html>
