@@ -3,46 +3,207 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northline Digital – Demo websites</title>
-<meta name="description" content="Demo websites designed and built by Northline Digital, a small web design team in Singapore. Each one is for a fictional business.">
+<title>Northline Digital – Websites that make small businesses look as good as they are</title>
+<meta name="description" content="Website design for small businesses in Singapore, by Kai at Northline Digital. See five demo websites, each for a fictional business.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+:root{
+ --night:#0a1626;--night-2:#10223a;--paper:#f5f1e8;--amber:#ffb454;--amber-2:#ffcb85;--mist:#9fb0c6;--ink:#101722;
+ --serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
+ --gut:clamp(20px,5vw,72px)
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:#f6f5f2;color:#17191c;line-height:1.6;font-size:16.5px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
-header{padding:56px 0 40px;border-bottom:1px solid #d9d7d0}
-header b{font-weight:600;font-size:15px;letter-spacing:.02em}
-h1{font-weight:500;font-size:clamp(32px,4.4vw,52px);line-height:1.08;letter-spacing:-.03em;margin:40px 0 18px;max-width:16em}
-header p{color:#55595f;max-width:36em}
-ul{list-style:none;padding:24px 0 72px}
-li a{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;text-decoration:none;color:inherit;padding:28px 0;border-bottom:1px solid #d9d7d0}
-li img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid #d9d7d0;transition:transform .4s}
-li a:hover img{transform:translateY(-3px)}
-li h2{font-weight:500;font-size:26px;letter-spacing:-.02em}
-li span{display:block;color:#6b6f75;font-size:14px;margin:4px 0 12px}
-li p{color:#45494f}
-li em{display:inline-block;margin-top:14px;font-style:normal;font-weight:500;border-bottom:1px solid currentColor}
-footer{padding:28px 0 48px;color:#6b6f75;font-size:14px;border-top:1px solid #d9d7d0}
-footer a{color:#17191c}
-@media (max-width:720px){li a{grid-template-columns:1fr;gap:16px}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--night)}
+body{font:400 17px/1.6 var(--sans);color:var(--paper);background:var(--night);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:8px 12px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;
+ background:radial-gradient(120% 70% at 50% 108%,rgba(255,180,84,.55),rgba(255,120,60,.18) 38%,transparent 62%),linear-gradient(180deg,#07101d 0%,var(--night) 55%,#14283f 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1px 1px at 20% 18%,#fff8,transparent),radial-gradient(1px 1px at 72% 12%,#fff6,transparent),radial-gradient(1.5px 1.5px at 88% 30%,#fff7,transparent),radial-gradient(1px 1px at 8% 44%,#fff5,transparent),radial-gradient(1px 1px at 46% 8%,#fff6,transparent),radial-gradient(1px 1px at 60% 36%,#fff4,transparent);animation:tw 6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.4}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:26px var(--gut)}
+.brand{font:600 15px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{width:22px;height:22px}
+.top a.m{font-size:14.5px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--amber);padding-bottom:2px}
+.top a.m:hover{color:var(--amber)}
+.hc{flex:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,6vh,72px) var(--gut) 0;max-width:1400px;width:100%;margin:0 auto}
+.kick{font:600 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:clamp(18px,3vh,32px);display:flex;align-items:center;gap:14px}
+.kick::before{content:"";width:36px;height:1.5px;background:var(--amber)}
+h1{font:300 clamp(46px,9.4vw,148px)/.94 var(--serif);letter-spacing:-.035em;font-variation-settings:"opsz" 144;max-width:12.5em;text-wrap:balance}
+h1 em{font-style:italic;font-weight:300;color:var(--amber)}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+h1 .ln span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation-delay:.24s}
+@keyframes rise{from{transform:translateY(105%)}}
+.sub{font-size:clamp(18px,1.7vw,23px);color:#c5d0df;max-width:30em;margin-top:clamp(20px,3.5vh,36px);animation:fade 1s .5s both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.go{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(24px,4vh,40px);align-self:flex-start;background:var(--amber);color:var(--night);font:700 16px var(--sans);text-decoration:none;padding:0 30px;min-height:56px;border-radius:999px;transition:transform .25s,background .25s;animation:fade 1s .65s both}
+.go:hover{background:var(--amber-2);transform:translateY(-2px)}
+.go svg{width:18px;height:18px;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(4px)}}
+
+/* phone strip */
+.strip{display:flex;gap:clamp(14px,2vw,28px);padding:clamp(28px,5vh,56px) var(--gut) 0;margin-top:auto;justify-content:center;align-items:flex-end;height:clamp(150px,26vh,300px);overflow:hidden;animation:fade 1.2s .8s both}
+.strip div{flex:0 0 auto;width:clamp(96px,13vw,190px);aspect-ratio:390/700;border-radius:22px 22px 0 0;border:2px solid rgba(255,255,255,.22);border-bottom:0;overflow:hidden;background:#000;box-shadow:0 -12px 60px rgba(255,180,84,.18)}
+.strip div:nth-child(odd){transform:translateY(18px)}
+.strip img{width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* work */
+.work{background:var(--paper);color:var(--ink);padding:clamp(64px,10vw,140px) 0 0;border-radius:36px 36px 0 0;margin-top:-30px;position:relative}
+.wh{padding:0 var(--gut);max-width:1400px;margin:0 auto clamp(32px,5vw,72px);display:grid;grid-template-columns:1fr auto;gap:20px 48px;align-items:end}
+.wh h2{font:300 clamp(36px,5.6vw,80px)/1 var(--serif);letter-spacing:-.03em}
+.wh h2 em{font-style:italic;color:#c46a12}
+.wh p{max-width:21em;color:#4a5260;font-size:16px}
+.cards{display:flex;flex-direction:column;gap:clamp(14px,2vw,28px);padding:0 clamp(10px,2vw,28px)}
+.card{--bg:#222;--fg:#fff;--ac:#fff;position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:clamp(20px,4vw,64px);padding:clamp(28px,5vw,72px) clamp(22px,5vw,72px);border-radius:28px;background:var(--bg);color:var(--fg);overflow:hidden;text-decoration:none;isolation:isolate}
+.card:nth-child(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.card:nth-child(even) .tx{order:2}
+.num{font:300 italic clamp(16px,1.4vw,20px) var(--serif);opacity:.7;margin-bottom:18px;display:block}
+.type{font:600 12.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ac);display:block;margin-bottom:12px}
+.card h3{font:400 clamp(38px,5vw,76px)/.95 var(--serif);letter-spacing:-.03em;margin-bottom:18px}
+.card p{font-size:clamp(16px,1.35vw,19px);max-width:23em;opacity:.88}
+.view{display:inline-flex;align-items:center;gap:10px;margin-top:28px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--fg);color:var(--bg);font:700 15.5px var(--sans);transition:gap .25s,transform .25s}
+.card:hover .view{gap:16px}
+.media{position:relative;padding-bottom:clamp(30px,6vw,70px);padding-right:clamp(40px,10vw,110px)}
+.desk{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 80px -20px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.12);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.desk::before{content:"";display:block;height:clamp(14px,2vw,24px);background:#e7e5e0 radial-gradient(circle at 12px 50%,#ff6058 3.5px,transparent 4px),radial-gradient(circle at 26px 50%,#ffbd2e 3.5px,transparent 4px),radial-gradient(circle at 40px 50%,#28c840 3.5px,transparent 4px);background-color:#e7e5e0}
+.desk img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.ph{position:absolute;right:0;bottom:0;width:clamp(96px,22%,170px);aspect-ratio:390/844;border-radius:clamp(14px,2.2vw,26px);border:clamp(3px,.5vw,6px) solid #14161a;background:#14161a;overflow:hidden;box-shadow:0 24px 60px -12px rgba(0,0,0,.6);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card:hover .desk{transform:translateY(-6px) rotate(-.4deg)}
+.card:hover .ph{transform:translateY(-12px) rotate(1.5deg)}
+.t1{--bg:#dfe4dc;--fg:#1c2420;--ac:#3f6a4f}
+.t2{--bg:#14264a;--fg:#f3f1ea;--ac:#ff8a86}
+.t3{--bg:#e9dfd0;--fg:#2b211c;--ac:#4d5b43}
+.t4{--bg:#f7dc7a;--fg:#2a1a14;--ac:#c93a24}
+.t5{--bg:#15161b;--fg:#efebe3;--ac:#c9c4ff}
+
+/* can do */
+.do{background:var(--paper);color:var(--ink);padding:clamp(56px,9vw,120px) var(--gut) clamp(40px,6vw,72px)}
+.do>div{max-width:1400px;margin:0 auto}
+.do h2{font:300 clamp(32px,4.6vw,64px)/1 var(--serif);letter-spacing:-.03em;margin-bottom:36px}
+.do h2 em{font-style:italic;color:#c46a12}
+.do ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink)}
+.do li{padding:24px 24px 24px 0}
+.do li+li{padding-left:24px;border-left:1px solid #cfc9bb}
+.do b{display:block;font:400 clamp(24px,2.4vw,34px)/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:8px}
+.do b i{font-style:italic;color:#c46a12}
+.do li span{font-size:15.5px;color:#4a5260}
+.fine{margin-top:28px;font-size:13.5px;color:#68707d;max-width:46em}
+
+/* contact */
+.contact{background:var(--night);padding:clamp(72px,11vw,150px) var(--gut) 40px;position:relative;overflow:hidden;
+ background:radial-gradient(90% 60% at 50% 120%,rgba(255,180,84,.4),transparent 60%),var(--night)}
+.contact>div{max-width:1400px;margin:0 auto}
+.contact h2{font:300 clamp(40px,7.4vw,112px)/.96 var(--serif);letter-spacing:-.035em;max-width:11em}
+.contact h2 em{font-style:italic;color:var(--amber)}
+.contact p{margin-top:24px;color:#c5d0df;max-width:30em;font-size:18px}
+.mail{display:inline-block;margin-top:32px;font:400 clamp(22px,3.8vw,52px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--paper);text-decoration:none;border-bottom:2px solid var(--amber);padding-bottom:6px;overflow-wrap:anywhere}
+.mail:hover{color:var(--amber)}
+.sign{margin-top:44px;font:italic 300 22px var(--serif);color:#e8edf5}
+.sign small{display:block;font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist);margin-top:4px;font-style:normal}
+.foot{margin-top:72px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:var(--mist)}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+ .wh{grid-template-columns:1fr}
+ .card,.card:nth-child(even){grid-template-columns:1fr;padding:30px 20px 0}
+ .card:nth-child(even) .tx{order:0}
+ .media{padding-right:0;padding-bottom:0;margin:0 -2px}
+ .desk{transform:translateY(0);border-radius:12px 12px 0 0}
+ .ph{right:10px;bottom:0;border-bottom:0;border-radius:18px 18px 0 0;width:clamp(96px,30%,140px)}
+ .do ul{grid-template-columns:1fr 1fr}.do li:nth-child(3){padding-left:0;border-left:0}.do li:nth-child(n+3){border-top:1px solid #cfc9bb}
+ .strip div:nth-child(n+5){display:none}
+}
+@media (max-width:520px){
+ .do ul{grid-template-columns:1fr}.do li,.do li+li{padding:20px 0;border-left:0}.do li+li{border-top:1px solid #cfc9bb}
+ .strip div:nth-child(n+4){display:none}
+ .top a.m{font-size:13.5px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
- <b>Northline Digital</b>
- <h1>Demo websites, built to show how we work.</h1>
- <p>Each site below is for a fictional business and uses stock photography. They're working examples of the layouts, writing and forms we build for small businesses in Singapore.</p>
-</div></header>
-<main class="wrap">
- <ul>
-  <li><a href="fernhollow-interiors/"><img src="fernhollow-interiors/preview.png" alt="Fernhollow demo homepage" loading="lazy"><div><h2>Fernhollow</h2><span>Renovation &amp; carpentry</span><p>Image-led site with a filterable project gallery, a sample itemised quotation and a 4-step quote form with floor-plan upload.</p><em>Open demo</em></div></a></li>
-  <li><a href="kestrel-learning/"><img src="kestrel-learning/preview.png" alt="Kestrel Learning House demo homepage" loading="lazy"><div><h2>Kestrel Learning House</h2><span>Tuition centre</span><p>Editorial layout with a syllabus by level, a class timetable, plainly stated fees and a trial-lesson form.</p><em>Open demo</em></div></a></li>
-  <li><a href="whisker-and-comb/"><img src="whisker-and-comb/preview.png" alt="Whisker &amp; Comb demo homepage" loading="lazy"><div><h2>Whisker &amp; Comb</h2><span>Cat grooming salon</span><p>Photo-led site with live opening hours, a typeset price list and a booking form with time slots.</p><em>Open demo</em></div></a></li>
- </ul>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="hero">
+ <div class="top">
+  <a class="brand" href="./" aria-label="Northline Digital"><svg viewBox="0 0 24 24" fill="none" stroke="#ffb454" stroke-width="2" aria-hidden="true"><path d="M12 2l3 9 7 1-7 2-3 8-3-8-7-2 7-1z" stroke-linejoin="round"/></svg>Northline Digital</a>
+  <a class="m" href="#contact">Get in touch</a>
+ </div>
+ <div class="hc">
+  <span class="kick">Web design · Singapore</span>
+  <h1><span class="ln"><span>Websites that make</span></span><span class="ln"><span>small businesses look</span></span><span class="ln"><span><em>as good as they are.</em></span></span></h1>
+  <p class="sub">Clear, fast, good-looking sites for Singapore shops, studios and services. Designed and built by one person: me.</p>
+  <a class="go" href="#work">See the work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
+ </div>
+ <div class="strip" aria-hidden="true">
+  <div><img src="img/fernhollow-interiors-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/kopi-and-crumb-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/forma-studio-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/kestrel-learning-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/whisker-and-comb-m.jpg" alt="" width="390" height="700"></div>
+ </div>
+</header>
+
+<main>
+<section class="work" id="work">
+ <div class="wh rv"><h2>Five sites, five <em>different</em> businesses.</h2><p>Each one has its own look, its own writing and a working form. Open any of them and try it on your phone.</p></div>
+ <div class="cards">
+  <a class="card t1 rv" href="fernhollow-interiors/"><div class="tx"><span class="num">01</span><span class="type">Renovation &amp; carpentry</span><h3>Fernhollow</h3><p>A project gallery you can filter, and a four-step quote form with floor-plan upload.</p><span class="view">View demo <span aria-hidden="true">→</span></span></div>
+   <div class="media"><div class="desk"><img src="img/fernhollow-interiors-d.jpg" alt="Fernhollow website on desktop" loading="lazy" width="1440" height="900"></div><div class="ph"><img src="img/fernhollow-interiors-m.jpg" alt="Fernhollow website on a phone" loading="lazy" width="390" height="844"></div></div></a>
+  <a class="card t2 rv" href="kestrel-learning/"><div class="tx"><span class="num">02</span><span class="type">Tuition centre</span><h3>Kestrel Learning House</h3><p>Editorial layout with a syllabus by level, a class timetable and fees stated plainly.</p><span class="view">View demo <span aria-hidden="true">→</span></span></div>
+   <div class="media"><div class="desk"><img src="img/kestrel-learning-d.jpg" alt="Kestrel Learning House website on desktop" loading="lazy" width="1440" height="900"></div><div class="ph"><img src="img/kestrel-learning-m.jpg" alt="Kestrel Learning House website on a phone" loading="lazy" width="390" height="844"></div></div></a>
+  <a class="card t3 rv" href="whisker-and-comb/"><div class="tx"><span class="num">03</span><span class="type">Cat grooming salon</span><h3>Whisker &amp; Comb</h3><p>Online booking with live open/closed hours and time slots that update by day.</p><span class="view">View demo <span aria-hidden="true">→</span></span></div>
+   <div class="media"><div class="desk"><img src="img/whisker-and-comb-d.jpg" alt="Whisker &amp; Comb website on desktop" loading="lazy" width="1440" height="900"></div><div class="ph"><img src="img/whisker-and-comb-m.jpg" alt="Whisker &amp; Comb website on a phone" loading="lazy" width="390" height="844"></div></div></a>
+  <a class="card t4 rv" href="kopi-and-crumb/"><div class="tx"><span class="num">04</span><span class="type">Café &amp; bakery</span><h3>Kopi &amp; Crumb</h3><p>A menu that builds a pickup order as you tap, plus live open/closed hours.</p><span class="view">View demo <span aria-hidden="true">→</span></span></div>
+   <div class="media"><div class="desk"><img src="img/kopi-and-crumb-d.jpg" alt="Kopi &amp; Crumb website on desktop" loading="lazy" width="1440" height="900"></div><div class="ph"><img src="img/kopi-and-crumb-m.jpg" alt="Kopi &amp; Crumb website on a phone" loading="lazy" width="390" height="844"></div></div></a>
+  <a class="card t5 rv" href="forma-studio/"><div class="tx"><span class="num">05</span><span class="type">Pilates studio</span><h3>Forma Studio</h3><p>A tabbed weekly timetable with one-tap trial-class booking.</p><span class="view">View demo <span aria-hidden="true">→</span></span></div>
+   <div class="media"><div class="desk"><img src="img/forma-studio-d.jpg" alt="Forma Studio website on desktop" loading="lazy" width="1440" height="900"></div><div class="ph"><img src="img/forma-studio-m.jpg" alt="Forma Studio website on a phone" loading="lazy" width="390" height="844"></div></div></a>
+ </div>
+</section>
+
+<section class="do">
+ <div>
+  <h2 class="rv">What I can do <em>for you</em></h2>
+  <ul class="rv">
+   <li><b>Fixes from <i>S$100</i></b><span>A broken form, a slow page, an out-of-date menu. Sorted, with your approval first.</span></li>
+   <li><b>Redesigns</b><span>Keep what works, replace what doesn't, and make it look the part.</span></li>
+   <li><b>New sites</b><span>From a single page to a full site with booking or ordering.</span></li>
+   <li><b>Everything by email</b><span>No calls or meetings. Reply when it suits you.</span></li>
+  </ul>
+  <p class="fine">Every website shown on this page is a demo for a fictional business. Photos are stock photography from Unsplash.</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div>
+  <h2 class="rv">Want one that looks <em>like this?</em></h2>
+  <p class="rv">Tell me about your business and I'll send a free mock-up, no obligation.</p>
+  <a class="mail rv" href="mailto:hellonorthlinedigital.com@gmail.com">hellonorthlinedigital.com@gmail.com</a>
+  <p class="sign rv">Kai<small>Northline Digital</small></p>
+  <div class="foot">© Northline Digital · Singapore</div>
+ </div>
+</section>
 </main>
-<footer><div class="wrap">Northline Digital · <a href="mailto:hellonorthlinedigital.com@gmail.com">hellonorthlinedigital.com@gmail.com</a> · All businesses shown are fictional.</div></footer>
+
+<script>
+(()=>{
+const els=[...document.querySelectorAll('.rv')];
+if(matchMedia('(prefers-reduced-motion:no-preference)').matches&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+})();
+</script>
 </body>
 </html>
