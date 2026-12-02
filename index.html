@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northline Digital – Websites that make small businesses look as good as they are</title>
+<title>Northline Digital – A proper website for your shop, studio or service</title>
 <meta name="description" content="Website design for small businesses in Singapore, by Kai at Northline Digital. See five demo websites, each for a fictional business.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a1626">
@@ -32,29 +32,43 @@ a{color:inherit}
 .top{display:flex;justify-content:space-between;align-items:center;padding:26px var(--gut)}
 .brand{font:600 15px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand svg{width:22px;height:22px}
-.top a.m{font-size:14.5px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--amber);padding-bottom:2px}
+.top a.m{font-size:14.5px;font-weight:600;text-decoration:none;padding:13px 0;min-height:44px;display:inline-flex;align-items:center;box-shadow:inset 0 -1.5px 0 var(--amber);background-clip:content-box}
 .top a.m:hover{color:var(--amber)}
 .hc{flex:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,6vh,72px) var(--gut) 0;max-width:1400px;width:100%;margin:0 auto}
 .kick{font:600 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:clamp(18px,3vh,32px);display:flex;align-items:center;gap:14px}
 .kick::before{content:"";width:36px;height:1.5px;background:var(--amber)}
-h1{font:300 clamp(46px,9.4vw,148px)/.94 var(--serif);letter-spacing:-.035em;font-variation-settings:"opsz" 144;max-width:12.5em;text-wrap:balance}
+h1{font:300 clamp(42px,6.4vw,92px)/.98 var(--serif);letter-spacing:-.012em;font-variation-settings:"opsz" 144;max-width:14em;text-wrap:balance}
+.by{font:italic 300 clamp(20px,1.9vw,27px)/1.3 var(--serif);color:#e9edf3;margin-top:clamp(20px,3vh,32px);padding-left:18px;border-left:2px solid var(--amber);animation:fade 1s .4s both}
+.by em{color:var(--amber)}
 h1 em{font-style:italic;font-weight:300;color:var(--amber)}
 h1 .ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
 h1 .ln span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
-h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation-delay:.24s}
+h1 .ln:nth-child(2) span{animation-delay:.12s}
 @keyframes rise{from{transform:translateY(105%)}}
 .sub{font-size:clamp(18px,1.7vw,23px);color:#c5d0df;max-width:30em;margin-top:clamp(20px,3.5vh,36px);animation:fade 1s .5s both}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}}
-.go{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(24px,4vh,40px);align-self:flex-start;background:var(--amber);color:var(--night);font:700 16px var(--sans);text-decoration:none;padding:0 30px;min-height:56px;border-radius:999px;transition:transform .25s,background .25s;animation:fade 1s .65s both}
+.go{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(24px,4vh,40px);margin-bottom:clamp(32px,5vh,56px);align-self:flex-start;background:var(--amber);color:var(--night);font:700 16px var(--sans);text-decoration:none;padding:0 30px;min-height:56px;border-radius:999px;transition:transform .25s,background .25s;animation:fade 1s .65s both}
 .go:hover{background:var(--amber-2);transform:translateY(-2px)}
 .go svg{width:18px;height:18px;animation:nudge 1.8s ease-in-out infinite}
 @keyframes nudge{50%{transform:translateY(4px)}}
 
 /* phone strip */
-.strip{display:flex;gap:clamp(14px,2vw,28px);padding:clamp(28px,5vh,56px) var(--gut) 0;margin-top:auto;justify-content:center;align-items:flex-end;height:clamp(150px,26vh,300px);overflow:hidden;animation:fade 1.2s .8s both}
-.strip div{flex:0 0 auto;width:clamp(96px,13vw,190px);aspect-ratio:390/700;border-radius:22px 22px 0 0;border:2px solid rgba(255,255,255,.22);border-bottom:0;overflow:hidden;background:#000;box-shadow:0 -12px 60px rgba(255,180,84,.18)}
-.strip div:nth-child(odd){transform:translateY(18px)}
+.strip{display:flex;gap:clamp(14px,2vw,28px);padding:0 var(--gut) 0 max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));margin-top:auto;justify-content:flex-start;align-items:flex-start;height:clamp(190px,30vh,320px);overflow:hidden;animation:fade 1.2s .8s both}
+.strip div{flex:0 0 auto;width:clamp(150px,15vw,220px);aspect-ratio:390/700;border-radius:22px 22px 0 0;border:2px solid rgba(255,255,255,.22);border-bottom:0;overflow:hidden;background:#000;box-shadow:0 -12px 60px rgba(255,180,84,.18)}
+.strip div:nth-child(even){transform:translateY(22px)}
+.strip div:nth-child(n+4){display:none}
 .strip img{width:100%;height:100%;object-fit:cover;object-position:top}
+
+@media (min-width:1000px){
+ .hc{padding-right:calc(var(--gut) + 46%)}
+ .sub{max-width:23em}
+ h1{font-size:clamp(40px,4.9vw,76px)}
+ .strip{position:absolute;right:max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));top:96px;bottom:48px;height:auto;padding:0;margin:0;width:46%;justify-content:flex-end;align-items:center;gap:clamp(14px,1.6vw,26px);overflow:visible}
+ .strip div{width:clamp(150px,15.5vw,225px);aspect-ratio:390/844;height:auto;border-radius:26px;border-bottom:2px solid rgba(255,255,255,.22);box-shadow:0 30px 70px -20px rgba(0,0,0,.6),0 0 60px rgba(255,180,84,.14)}
+ .strip div:nth-child(odd){transform:translateY(34px)}
+ .strip div:nth-child(even){transform:translateY(-34px)}
+ .strip div:nth-child(n+4){display:none}
+}
 
 /* work */
 .work{background:var(--paper);color:var(--ink);padding:clamp(64px,10vw,140px) 0 0;border-radius:36px 36px 0 0;margin-top:-30px;position:relative}
@@ -106,7 +120,7 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation
 .contact h2{font:300 clamp(40px,7.4vw,112px)/.96 var(--serif);letter-spacing:-.035em;max-width:11em}
 .contact h2 em{font-style:italic;color:var(--amber)}
 .contact p{margin-top:24px;color:#c5d0df;max-width:30em;font-size:18px}
-.mail{display:inline-block;margin-top:32px;font:400 clamp(22px,3.8vw,52px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--paper);text-decoration:none;border-bottom:2px solid var(--amber);padding-bottom:6px;overflow-wrap:anywhere}
+.mail{display:inline-block;margin-top:32px;font:400 clamp(17px,5.2vw,52px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--paper);text-decoration:none;border-bottom:2px solid var(--amber);padding-bottom:6px;overflow-wrap:normal;word-break:normal}
 .mail:hover{color:var(--amber)}
 .sign{margin-top:44px;font:italic 300 22px var(--serif);color:#e8edf5}
 .sign small{display:block;font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist);margin-top:4px;font-style:normal}
@@ -118,15 +132,17 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation
  .wh{grid-template-columns:1fr}
  .card,.card:nth-child(even){grid-template-columns:1fr;padding:30px 20px 0}
  .card:nth-child(even) .tx{order:0}
- .media{padding-right:0;padding-bottom:0;margin:0 -2px}
- .desk{transform:translateY(0);border-radius:12px 12px 0 0}
- .ph{right:10px;bottom:0;border-bottom:0;border-radius:18px 18px 0 0;width:clamp(96px,30%,140px)}
+ .media{padding:0;margin:0}
+ .desk{display:none}
+ .ph{position:relative;right:auto;bottom:auto;margin:0 auto;border-bottom:0;border-radius:22px 22px 0 0;width:min(62%,250px)}
+ .card:hover .ph{transform:none}
  .do ul{grid-template-columns:1fr 1fr}.do li:nth-child(3){padding-left:0;border-left:0}.do li:nth-child(n+3){border-top:1px solid #cfc9bb}
- .strip div:nth-child(n+5){display:none}
 }
 @media (max-width:520px){
  .do ul{grid-template-columns:1fr}.do li,.do li+li{padding:20px 0;border-left:0}.do li+li{border-top:1px solid #cfc9bb}
- .strip div:nth-child(n+4){display:none}
+ .strip{justify-content:center;padding:0 var(--gut)}
+ .strip div:nth-child(n+2){display:none}
+ .strip div{width:150px;transform:rotate(-4deg) translateY(10px)!important}
  .top a.m{font-size:13.5px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
@@ -142,16 +158,17 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation
  </div>
  <div class="hc">
   <span class="kick">Web design · Singapore</span>
-  <h1><span class="ln"><span>Websites that make</span></span><span class="ln"><span>small businesses look</span></span><span class="ln"><span><em>as good as they are.</em></span></span></h1>
-  <p class="sub">Clear, fast, good-looking sites for Singapore shops, studios and services. Designed and built by one person: me.</p>
+  <h1><span class="ln"><span>A proper website for</span></span><span class="ln"><span>your shop, studio or service.</span></span></h1>
+  <p class="by">Built by one person, <em>in Singapore.</em></p>
+  <p class="sub">Sites that load fast, read well on a phone, and let customers book or order without a phone call. I design and build every one myself.</p>
   <a class="go" href="#work">See the work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
  </div>
  <div class="strip" aria-hidden="true">
-  <div><img src="img/fernhollow-interiors-m.jpg" alt="" width="390" height="700"></div>
-  <div><img src="img/kopi-and-crumb-m.jpg" alt="" width="390" height="700"></div>
-  <div><img src="img/forma-studio-m.jpg" alt="" width="390" height="700"></div>
-  <div><img src="img/kestrel-learning-m.jpg" alt="" width="390" height="700"></div>
   <div><img src="img/whisker-and-comb-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/fernhollow-interiors-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/forma-studio-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/kopi-and-crumb-m.jpg" alt="" width="390" height="700"></div>
+  <div><img src="img/kestrel-learning-m.jpg" alt="" width="390" height="700"></div>
  </div>
 </header>
 
@@ -174,12 +191,12 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation
 
 <section class="do">
  <div>
-  <h2 class="rv">What I can do <em>for you</em></h2>
+  <h2 class="rv">What I can do <em>for your site</em></h2>
   <ul class="rv">
    <li><b>Fixes from <i>S$100</i></b><span>A broken form, a slow page, an out-of-date menu. Sorted, with your approval first.</span></li>
    <li><b>Redesigns</b><span>Keep what works, replace what doesn't, and make it look the part.</span></li>
    <li><b>New sites</b><span>From a single page to a full site with booking or ordering.</span></li>
-   <li><b>Everything by email</b><span>No calls or meetings. Reply when it suits you.</span></li>
+   <li><b>One email thread</b><span>Questions, drafts and changes all in one place. Reply when it suits you.</span></li>
   </ul>
   <p class="fine">Every website shown on this page is a demo for a fictional business. Photos are stock photography from Unsplash.</p>
  </div>
